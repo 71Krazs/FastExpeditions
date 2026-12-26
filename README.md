@@ -2,7 +2,7 @@
 
 Sets expedition base time by the game’s actual difficulty: **Easy 5 minutes**,
 **Normal 10 minutes**, **Hard 15 minutes**, and **VeryHard 20 minutes**. It
-covers all 18 current routes.
+covers all 19 current routes, including Forbidden Laboratory.
 
 Only `DT_CharacterTeamMissionDataTable.RequiredSeconds` is changed. Rewards,
 reward chances, required strength, Pal elements, unlock conditions, and Pal
